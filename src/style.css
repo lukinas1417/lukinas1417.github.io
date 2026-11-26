@@ -88,6 +88,10 @@ h1 { margin-top: 6px; font-size: clamp(1.9rem, 3.8vw, 2.7rem); font-weight: 750;
 .resumo-caso { max-width: 70ch; margin-top: 10px; color: var(--suave); }
 .figura { display: block; margin-top: 18px; border: 1px solid var(--tinta); }
 .figura:hover img { opacity: 0.95; }
+.detalhes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 18px; }
+.detalhes figure { margin: 0; }
+.detalhes img { display: block; width: 100%; height: auto; border: 1px solid var(--tinta); }
+.detalhes figcaption { margin-top: 6px; font-size: 0.75rem; }
 
 /* ---------- demais seções: título na margem, conteúdo ao lado ---------- */
 .bloco { display: grid; grid-template-columns: 170px 1fr; gap: 32px; padding: 34px 0; border-top: 1px solid var(--linha); }
