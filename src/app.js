@@ -21,6 +21,7 @@ const PT = {
   'o.lp.tag': "demonstração · produto fictício",
   'o.lp.d': "Página de vendas em que a rolagem e os controles animam o produto até o formulário de inscrição, com uma API que salva cada contato antes de enviar o e-mail, filtra spam e grava envios repetidos uma única vez. A demonstração online é só o front-end e não envia nada.",
   'o.lp.visit': "Abrir a demonstração",
+  'o.lp.code': "Código",
   'o.ind.t': "Sistemas para o setor industrial",
   'o.ind.tag': "código privado",
   'o.ind.d': "Sistemas sob medida para a operação de uma indústria: automação de processos, rastreabilidade com QR Code, integração entre sistemas web, leitores e impressoras de etiquetas, e aplicativos móveis para rotinas operacionais.",
