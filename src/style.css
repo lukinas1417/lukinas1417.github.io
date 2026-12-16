@@ -93,6 +93,12 @@ h1 { margin-top: 6px; font-size: clamp(1.9rem, 3.8vw, 2.7rem); font-weight: 750;
 .detalhes img { display: block; width: 100%; height: auto; border: 1px solid var(--tinta); }
 .detalhes figcaption { margin-top: 6px; font-size: 0.75rem; }
 
+/* ---------- estudo de caso ---------- */
+.caso { margin-top: 22px; }
+.caso > div { display: grid; grid-template-columns: 190px 1fr; gap: 20px; padding: 12px 0; border-top: 1px solid var(--linha); }
+.caso dt { font: 500 11.5px/1.9 var(--mono); letter-spacing: 0.07em; text-transform: uppercase; color: var(--acento-texto); }
+.caso dd { max-width: 68ch; }
+
 /* ---------- demais seções: título na margem, conteúdo ao lado ---------- */
 .bloco { display: grid; grid-template-columns: 170px 1fr; gap: 32px; padding: 34px 0; border-top: 1px solid var(--linha); }
 .margem h2 { font: 500 12px/1.5 var(--mono); letter-spacing: 0.07em; text-transform: uppercase; color: var(--acento-texto); padding-top: 4px; }
@@ -147,7 +153,7 @@ h1 { margin-top: 6px; font-size: clamp(1.9rem, 3.8vw, 2.7rem); font-weight: 750;
 }
 @media (max-width: 760px) {
   .bloco { grid-template-columns: 1fr; gap: 12px; padding: 28px 0; }
-  .experiencia li, .stack > div { grid-template-columns: 1fr; gap: 2px; }
+  .experiencia li, .stack > div, .caso > div { grid-template-columns: 1fr; gap: 2px; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }

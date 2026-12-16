@@ -45,6 +45,56 @@
       </div>
     </header>
 
+    <section class="destaque" id="rejoga">
+      <div class="destaque-topo">
+        <div>
+          <p class="rotulo" data-i18n="rj.kind">Featured · my own product · in production</p>
+          <h2 data-i18n="rj.h">Rejoga, a boardgame marketplace</h2>
+        </div>
+        <p class="links">
+          <a href="https://rejoga.com.br" rel="noopener" data-i18n="o.rejoga.visit">Visit rejoga.com.br</a>
+        </p>
+      </div>
+      <p class="resumo-caso" data-i18n="rj.desc">I own and develop Rejoga, a marketplace where players in Brazil buy and sell boardgames and keep track of their collections. The code is private.</p>
+      <a class="figura" href="https://rejoga.com.br" rel="noopener" aria-label="Open Rejoga" data-i18n-attr="aria-label:rj.open">
+        <img src="assets/rejoga-welcome.png" width="1440" height="810"
+             alt="Rejoga welcome page with three choices: buy a game, sell a game or organise a collection" data-i18n-attr="alt:rj.alt1">
+      </a>
+      <dl class="caso">
+        <div>
+          <dt data-i18n="rj.problem.t">The problem</dt>
+          <dd data-i18n="rj.problem.d">Used boardgames change hands between strangers. The buyer needs to know the money is safe until the box arrives as described, and the seller needs to know they will be paid and how to ship.</dd>
+        </div>
+        <div>
+          <dt data-i18n="rj.built.t">What I built</dt>
+          <dd data-i18n="rj.built.d">A marketplace with a game catalogue and personal collections, listings, cart and checkout, Pix and card payments, shipping quotes and tracking, order messages, ratings, support, mediation and an admin dashboard.</dd>
+        </div>
+        <div>
+          <dt data-i18n="rj.trust.t">Trust in the flow</dt>
+          <dd data-i18n="rj.trust.d">Payment is held and the seller is paid only after delivery is confirmed. The buyer has 48 hours to report an item that differs from the listing, and disputes go to mediation.</dd>
+        </div>
+        <div>
+          <dt data-i18n="rj.data.t">Data integrity</dt>
+          <dd data-i18n="rj.data.d">The order keeps its own copy of price and shipping, so a later price change does not rewrite a past sale. One cart is a single payment split into separate orders. Each order event sends its email only once. Bank details are encrypted and reachable only by the server.</dd>
+        </div>
+        <div>
+          <dt data-i18n="rj.welcome.t">New visitors</dt>
+          <dd data-i18n="rj.welcome.d">Someone arriving by link did not know what the site was or where to start. A welcome page now asks what they came to do (buy, sell or organise a collection), shows how it works, and takes sellers to sign-up with the way back to the listing form.</dd>
+        </div>
+      </dl>
+      <div class="detalhes">
+        <figure>
+          <img src="assets/rejoga-market.png" width="1440" height="810" loading="lazy" alt="Market with filters and used games for sale" data-i18n-attr="alt:rj.alt2">
+          <figcaption class="mono" data-i18n="rj.cap2">Market: filters by location, condition and price</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/rejoga-catalog.png" width="1440" height="810" loading="lazy" alt="Game catalogue with buttons to mark games as owned, played or wanted" data-i18n-attr="alt:rj.alt3">
+          <figcaption class="mono" data-i18n="rj.cap3">Catalogue: offers and personal collection</figcaption>
+        </figure>
+      </div>
+      <p class="linha-stack mono">React · Tailwind CSS · Node.js · <span data-i18n="s.rest">REST APIs</span> · PostgreSQL · Supabase · AWS S3 · Mercado Pago · Melhor Envio</p>
+    </section>
+
     <section class="destaque" id="radar">
       <div class="destaque-topo">
         <div>
@@ -98,12 +148,6 @@
       <div class="margem"><h2 data-i18n="sec.others">Other projects</h2></div>
       <ul class="sistemas">
         <li>
-          <div class="topo-item"><h3>Rejoga</h3><span class="etiqueta mono" data-i18n="o.rejoga.tag">in production · private code</span></div>
-          <p data-i18n="o.rejoga.d">A boardgame marketplace for the Brazilian market: listings, orders, logistics, notifications, support, mediation and an admin dashboard.</p>
-          <p class="linha-stack mono">React · Tailwind CSS · Node.js · <span data-i18n="s.rest">REST APIs</span> · PostgreSQL · Supabase · AWS S3 · Mercado Pago · Melhor Envio</p>
-          <p class="links"><a href="https://rejoga.com.br" rel="noopener" data-i18n="o.rejoga.visit">Visit rejoga.com.br</a></p>
-        </li>
-        <li>
           <div class="topo-item"><h3 data-i18n="o.ind.t">Systems for the industrial sector</h3><span class="etiqueta mono" data-i18n="o.ind.tag">private code</span></div>
           <p data-i18n="o.ind.d">Custom systems for a manufacturer's daily operation: process automation, QR Code traceability, integration between web systems, scanners and label printers, and mobile apps for floor routines.</p>
           <p class="linha-stack mono">Node.js · PHP · Flutter · C++ · <span data-i18n="s.hw">Hardware integrations</span></p>
@@ -122,9 +166,9 @@
           </div>
         </li>
         <li>
-          <p class="quando mono" data-i18n="exp2.when">Private project in production</p>
+          <p class="quando mono" data-i18n="exp2.when">In production</p>
           <div>
-            <h3><span data-i18n="exp2.role">Full Stack Developer</span> <span class="empresa">· Rejoga</span></h3>
+            <h3><span data-i18n="exp2.role">Owner and Full Stack Developer</span> <span class="empresa">· Rejoga</span></h3>
             <p data-i18n="exp2.desc">Development and evolution of a boardgame marketplace: front end in React and Tailwind CSS, back end in Node.js with REST APIs, and integrated payments and logistics.</p>
           </div>
         </li>
@@ -150,6 +194,7 @@
   <nav class="trilha" aria-label="Page sections" data-i18n-attr="aria-label:nav.label">
     <ol>
       <li><a href="#inicio" data-i18n="nav.top">Start</a></li>
+      <li><a href="#rejoga">Rejoga</a></li>
       <li><a href="#radar" data-i18n="nav.radar">Radar</a></li>
       <li><a href="#projetos" data-i18n="nav.projects">Projects</a></li>
       <li><a href="#experiencia" data-i18n="nav.exp">Experience</a></li>
